@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", sans-serif;
+  --color-brand-ink: #18171d;
+  --color-brand-primary: #353241;
+  --color-brand-secondary: #5f5f69;
+  --color-brand-tertiary: #6c6c77;
+  --color-brand-border: #e2e0e6;
+  --color-brand-subtle: #f0eeeb;
+  --radius-control: 8px;
+  --radius-card: 14px;
+  --radius-auth: 24px;
+}
+
+:root {
+  font-family: "Geist", sans-serif;
+  color: #353241;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #7a70ce;
+  outline-offset: 2px;
+}
